@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">orkvacy / krotago</title>
+  <desc id="desc">A terminal-inspired profile banner with a green loop motif.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21372f" stroke-width="1"/></pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#112a23"/><stop offset="1" stop-color="#0d1514"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="#0d1514"/>
+  <rect x="760" width="440" height="360" rx="20" fill="url(#glow)"/>
+  <rect x="760" width="440" height="360" fill="url(#grid)"/>
+  <path d="M32 64H1168" stroke="#2b4038"/>
+  <g fill="#748c80"><circle cx="40" cy="34" r="5"/><circle cx="60" cy="34" r="5"/><circle cx="80" cy="34" r="5"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="108" y="40" font-size="14" fill="#9bb3a7">~/orkvacy</text>
+    <text x="54" y="122" font-size="18" fill="#7ee2b8">$ whoami</text>
+    <text x="50" y="203" font-size="72" font-weight="700" letter-spacing="-3" fill="#edf7f0">orkvacy<tspan fill="#7ee2b8">_</tspan></text>
+    <text x="54" y="249" font-size="23" fill="#aec6b9">also known as krotago</text>
+    <text x="54" y="312" font-size="14" fill="#7ee2b8">CODE / PROJECTS / LEARNING</text>
+    <text x="827" y="133" font-size="16" fill="#9bb3a7">01 / KEEP BUILDING</text>
+    <text x="821" y="239" font-size="88" font-weight="700" fill="#7ee2b8">{<tspan fill="#edf7f0"> ↻ </tspan>}</text>
+    <text x="827" y="288" font-size="16" fill="#9bb3a7">learn. build. repeat.</text>
+  </g>
+</svg>
