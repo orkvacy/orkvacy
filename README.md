@@ -1,24 +1,44 @@
-```zsh
-> orkvacy / krotago
-```
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="orkvacy / krotago — code, projects, learning" />
+</p>
 
-<img align="left" src="https://github.com/orkvacy.png" alt="avatar" width="300" />
+<p align="center">
+  <a href="https://ascii.web.id"><strong>Website ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:nabilrahmatullahhhh@gmail.com"><strong>Email ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-nabil-rahmatullah-6255451a1/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-<pre>
-<b>Languages:</b>  TypeScript, Go, PHP,
-            Java, Python
-<b>Frameworks:</b> React, Next.js, Laravel,
-            Spring Boot
-<b>Database:</b>   MySQL, SQLite, PostgreSQL
-<b>Learning:</b>   Flutter, Dart
-<b>Site:</b>       <a href="https://ascii.web.id">ascii.web.id</a>
-<b>Email:</b>      <a href="mailto:nabilrahmatullahhhh@gmail.com">nabilrahmatullahhhh@gmail.com</a>
-<b>Discord:</b>    krotago
-<b>LinkedIn:</b>   <a href="https://www.linkedin.com/in/muhammad-nabil-rahmatullah-6255451a1/">muhammad-nabil-rahmatullah</a>
-</pre>
+<p align="center">
+  <a href="#about">About</a> &nbsp;/&nbsp;
+  <a href="#projects">Projects</a> &nbsp;/&nbsp;
+  <a href="#activity">Activity</a>
+</p>
 
+## About
 
-<br clear="both"/>
+<img align="right" src="https://github.com/orkvacy.png" alt="orkvacy's GitHub avatar" width="120" />
+
+**orkvacy / krotago**
+
+Web projects, from lab tools and village services to a game for learning loops.
+
+- **Website:** [ascii.web.id](https://ascii.web.id)
+- **Email:** [nabilrahmatullahhhh@gmail.com](mailto:nabilrahmatullahhhh@gmail.com)
+- **Discord:** `krotago`
+- **LinkedIn:** [muhammad-nabil-rahmatullah](https://www.linkedin.com/in/muhammad-nabil-rahmatullah-6255451a1/)
+
+<br clear="both" />
+
+### Toolbox
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | TypeScript · Go · PHP · Java · Python |
+| Frameworks | React · Next.js · Laravel · Spring Boot |
+| Databases | MySQL · SQLite · PostgreSQL |
+| Currently learning | Flutter · Dart |
 
 ---
 
@@ -32,11 +52,7 @@
 
 Website for Lab ASCII. Before this, schedules, modules, assignments, and requests were spread across spreadsheets, Google Classroom, and paper forms. Now they're in one place with student accounts.
 
-![](https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![](https://img.shields.io/badge/oRPC-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![](https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black)
+**Stack:** `TanStack Start` · `React 19` · `oRPC` · `Drizzle` · `Turso`
 
 </td>
 <td width="50%" valign="top">
@@ -45,10 +61,7 @@ Website for Lab ASCII. Before this, schedules, modules, assignments, and request
 
 Residents request official letters online. Requests go through two levels of approval, the letter is generated as a PDF with a QR code for verification. I designed the database (17 tables).
 
-![](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Stack:** `Next.js` · `TypeScript` · `Drizzle` · `MySQL`
 
 </td>
 </tr>
@@ -59,10 +72,7 @@ Residents request official letters online. Requests go through two levels of app
 
 A game for practicing loops. You read a `for` loop (sometimes nested) and walk the grid the way the code says. Levels are drawn in an admin editor. The Go backend serves the frontend, so it runs as a single Docker container.
 
-![](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Stack:** `React` · `Go` · `SQLite` · `Docker`
 
 </td>
 <td width="50%" valign="top">
@@ -71,10 +81,7 @@ A game for practicing loops. You read a `for` loop (sometimes nested) and walk t
 
 Each RT used to report monthly data in Excel. This replaces it with a form that checks the input, and the results show up on the village's public statistics page.
 
-![](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Stack:** `Next.js` · `TypeScript` · `Zod` · `MySQL`
 
 </td>
 </tr>
@@ -85,9 +92,7 @@ Each RT used to report monthly data in Excel. This replaces it with a form that 
 
 A map of which universities the school's alumni went to. Started as a course project and ended up as a journal paper.
 
-![](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+**Stack:** `Laravel` · `MySQL` · `Leaflet`
 
 </td>
 <td width="50%" valign="top">
@@ -96,9 +101,7 @@ A map of which universities the school's alumni went to. Started as a course pro
 
 Workout tracker, made for my OOP class.
 
-![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Stack:** `Java` · `Spring Boot` · `MySQL`
 
 </td>
 </tr>
@@ -110,10 +113,18 @@ Also: [XAUUSD gold price analysis](https://github.com/orkvacy/forex-analyst-oop)
 
 ## Activity
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orkvacy/orkvacy/main/profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orkvacy/orkvacy/main/profile-3d-contrib/profile-green.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/orkvacy/orkvacy/main/profile-3d-contrib/profile-green.svg" alt="orkvacy's GitHub contributions visualized as a 3D landscape" />
+  </picture>
+</p>
 
-<img width="100%" src="https://raw.githubusercontent.com/orkvacy/orkvacy/main/profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" />
+<p align="center">
+  <img width="495" src="https://streak-stats.demolab.com/?user=orkvacy&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=39d353&amp;fire=39d353&amp;currStreakLabel=39d353" alt="orkvacy's GitHub contribution streak" />
+</p>
 
-<img src="https://streak-stats.demolab.com/?user=orkvacy&theme=tokyonight&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353" alt="GitHub streak" />
-
-</div>
+<p align="center">
+  <sub>Discord: <code>krotago</code> &nbsp;·&nbsp; <a href="https://ascii.web.id">ascii.web.id</a></sub>
+</p>
